@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Doctors</h2>
+  <ul>
+    {% for d in doctors %}
+      <li>{{ d.full_name }} — {{ d.specialty }} at {{ d.health_center.name if d.health_center else 'N/A' }}</li>
+    {% else %}
+      <li>No doctors</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Register</h2>
+  <form method="post">
+    {{ form.hidden_tag() }}
+    <p>{{ form.full_name.label }} {{ form.full_name(size=40) }}</p>
+    <p>{{ form.email.label }} {{ form.email(size=40) }}</p>
+    <p>{{ form.password.label }} {{ form.password() }}</p>
+    <p>{{ form.confirm.label }} {{ form.confirm() }}</p>
+    <p>{{ form.submit() }}</p>
+  </form>
+{% endblock %}

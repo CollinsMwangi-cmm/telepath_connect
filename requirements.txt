@@ -1,0 +1,9 @@
+Flask>=2.3
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Login
+Flask-WTF
+Flask-Bcrypt
+python-dotenv
+pymysql
+geopy           # optional for geocoding / distance calc (or use own haversine)

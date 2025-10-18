@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Book Appointment</h2>
+  <form method="post">
+    {{ form.hidden_tag() }}
+    <p>
+      {{ form.doctor_id.label }}<br>
+      {{ form.doctor_id() }}
+    </p>
+    <p>
+      {{ form.scheduled_at.label }}<br>
+      {{ form.scheduled_at(size=30, placeholder="2025-10-20 14:30") }}
+    </p>
+    <p>
+      {{ form.reason.label }}<br>
+      {{ form.reason(rows=4, cols=40) }}
+    </p>
+    <p>{{ form.submit() }}</p>
+  </form>
+{% endblock %}
